@@ -194,5 +194,3 @@ A few concrete extensions, in priority order:
 Built with ❤️ by **[the team](https://github.com/somya-ban)**.
 
 </div>
-#   T a l k 2 D a t a  
- 
