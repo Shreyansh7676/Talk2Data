@@ -189,8 +189,3 @@ A few concrete extensions, in priority order:
 
 🌐 Extend the schema linker to support cross-schema joins where federated query routing decides which warehouse to execute against.
 
-<div align="center">
-
-Built with ❤️ by **[the team](https://github.com/somya-ban)**.
-
-</div>
